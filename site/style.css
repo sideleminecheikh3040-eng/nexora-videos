@@ -110,4 +110,7 @@ footer img{margin:0 auto 20px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #sent { overflow-wrap: anywhere; }
 .barber{padding-top:0}
-.do .soon{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:10px 22px;border:2px dashed #ffffff59;border-radius:14px;font-size:17px;text-align:start}.soon b{font-weight:700;color:#fff}.soon span{color:#ffd994;font-weight:700}
+.hand{display:grid;grid-template-columns:1fr auto;gap:clamp(32px,6vw,88px);align-items:center;margin-top:var(--gap);scroll-margin-top:24px}
+.hand .stages{margin-top:34px}.hand .stages p{color:var(--quiet)}.closed{margin-top:30px;padding:18px 22px;background:var(--ground);border-radius:14px}
+.hand>img{width:min(300px,100%);border:8px solid #06131f;border-radius:34px}
+@media(max-width:900px){.hand{grid-template-columns:1fr}.hand>img{margin-inline:auto}}
