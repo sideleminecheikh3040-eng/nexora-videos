@@ -24,12 +24,7 @@ function links() {
     a.target = '_blank';
     a.rel = 'noopener';
   }
-  if (!file) return;
-  const get = document.getElementById('get');
-  get.href = file;
-  get.removeAttribute('target');
-  get.textContent = 'تحميل لـ Windows';
-  document.getElementById('wait').hidden = true;
+  if (file) document.getElementById('get').href = file;
 }
 
 function plan(price, term) {
