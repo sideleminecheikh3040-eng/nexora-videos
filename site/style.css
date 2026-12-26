@@ -114,3 +114,4 @@ footer img{margin:0 auto 20px}
 .hand .stages{margin-top:34px}.hand .stages p{color:var(--quiet)}.closed{margin-top:30px;padding:18px 22px;background:var(--ground);border-radius:14px}
 .hand>img{width:min(300px,100%);border:8px solid #06131f;border-radius:34px}
 @media(max-width:900px){.hand{grid-template-columns:1fr}.hand>img{margin-inline:auto}}
+.hand .btn{margin-top:24px}

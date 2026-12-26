@@ -89,6 +89,10 @@ ask.src =
   `&sheet=${encodeURIComponent('الموقع')}&tqx=responseHandler:nexoraPanel`;
 document.head.append(ask);
 
+// On a phone the button opens the app itself; on a computer it leads to the steps.
+if (/iPhone|iPad|Android/i.test(navigator.userAgent))
+  document.getElementById('get-phone').href = 'https://nexora-phone.nexorapro-mr.workers.dev/';
+
 // Most visitors arrive on a phone, and the program is for a computer.
 document.getElementById('send').addEventListener('click', async () => {
   const url = location.href.split('#')[0] + '#download';
