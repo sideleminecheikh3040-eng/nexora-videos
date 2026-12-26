@@ -108,3 +108,4 @@ footer img{margin:0 auto 20px}
   .steps{grid-template-columns:1fr;gap:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#sent { overflow-wrap: anywhere; }
