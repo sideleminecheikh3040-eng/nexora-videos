@@ -110,3 +110,4 @@ footer img{margin:0 auto 20px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #sent { overflow-wrap: anywhere; }
 .barber{padding-top:0}
+.do .soon{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:10px 22px;border:2px dashed #ffffff59;border-radius:14px;font-size:17px;text-align:start}.soon b{font-weight:700;color:#fff}.soon span{color:#ffd994;font-weight:700}
