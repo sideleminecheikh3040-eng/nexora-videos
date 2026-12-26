@@ -109,3 +109,4 @@ footer img{margin:0 auto 20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #sent { overflow-wrap: anywhere; }
+.barber{padding-top:0}
