@@ -89,9 +89,30 @@ ask.src =
   `&sheet=${encodeURIComponent('الموقع')}&tqx=responseHandler:nexoraPanel`;
 document.head.append(ask);
 
+// The shortcuts: each one shows its own picture.
+for (const tile of all('[data-show]'))
+  tile.addEventListener('click', () => {
+    for (const other of all('[data-show]')) {
+      other.setAttribute('aria-pressed', String(other === tile));
+      document.getElementById(`show-${other.dataset.show}`).hidden = other !== tile;
+    }
+  });
+
+// A link or a download that needs steps opens them.
+function open(id) {
+  const steps = document.getElementById(id);
+  if (!steps || steps.tagName !== 'DETAILS') return;
+  steps.open = true;
+  steps.scrollIntoView();
+}
+addEventListener('hashchange', () => open(location.hash.slice(1)));
+open(location.hash.slice(1));
+document.getElementById('get').addEventListener('click', () => setTimeout(open, 600, 'install'));
+
 // On a phone the button opens the app itself; on a computer it leads to the steps.
-if (/iPhone|iPad|Android/i.test(navigator.userAgent))
-  document.getElementById('get-phone').href = 'https://nexora-phone.nexorapro-mr.workers.dev/';
+const onPhone = document.getElementById('get-phone');
+if (/iPhone|iPad|Android/i.test(navigator.userAgent)) onPhone.href = 'https://nexora-phone.nexorapro-mr.workers.dev/';
+else onPhone.addEventListener('click', () => open('phone'));
 
 // Most visitors arrive on a phone, and the program is for a computer.
 document.getElementById('send').addEventListener('click', async () => {

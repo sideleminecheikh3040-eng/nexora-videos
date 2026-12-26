@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEXORA PRO: برنامج إدارة المحلات في موريتانيا</title>
 <meta name="description" content="برنامج عربي لإدارة محلك على الكمبيوتر: البيع والفواتير والمخزون والديون والربح الصافي. يعمل دون إنترنت، وبالأوقية الجديدة والقديمة.">
-<meta name="theme-color" content="#0a1e33">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://nexorapro-mr.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_MR">
@@ -20,156 +20,79 @@
 </head>
 <body>
 <a class="skip" href="#main">إلى المحتوى</a>
-
-<header class="top">
-  <svg class="awning" viewBox="0 0 800 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#30b2b8" d="M0 0h100v14a50 50 0 0 1-100 0ZM200 0h100v14a50 50 0 0 1-100 0ZM400 0h100v14a50 50 0 0 1-100 0ZM600 0h100v14a50 50 0 0 1-100 0Z"/><path fill="#efb04a" d="M100 0h100v14a50 50 0 0 1-100 0ZM300 0h100v14a50 50 0 0 1-100 0ZM500 0h100v14a50 50 0 0 1-100 0ZM700 0h100v14a50 50 0 0 1-100 0Z"/></svg>
-  <nav class="in nav" aria-label="أقسام الموقع">
-    <a href="#top" class="logo"><img src="site/logo-dark-background.svg" width="176" height="50" alt="NEXORA PRO"></a>
-    <div class="links"><a href="#program">البرنامج</a><a href="#price">السعر</a><a href="#install">التثبيت</a><a href="#questions">أسئلة</a></div>
-    <a class="btn small" href="#download">تحميل</a>
-  </nav>
-  <div class="in hero" id="top">
-    <h1>آخر النهار <span>تعرف كم ربحت</span></h1>
-    <p>NEXORA PRO برنامج لإدارة محلك على الكمبيوتر. تبيع وتطبع الفاتورة، وينقص المخزون وحده، ويبقى كل دين مكتوباً باسم صاحبه.</p>
-    <div class="acts">
-      <a class="btn gold" href="#download">حمّل البرنامج للكمبيوتر</a>
-      <a class="btn line" data-wa href="https://wa.me/22277102077">اسألنا على واتساب</a>
-    </div>
-    <p class="under"><b><bdi data-days>14 يوماً</bdi> مجاناً</b> لكل زبون جديد، بلا دفع مسبق.</p>
-    <picture class="screen"><source media="(max-width:640px)" srcset="site/home-phone.webp" width="1080" height="615"><img src="site/home.webp" width="1600" height="1000" alt="الصفحة الأولى في البرنامج: مبيعات اليوم وربح الفواتير والمصاريف، وتحتها أزرار الأقسام" fetchpriority="high"></picture>
-  </div>
+<header class="in bar">
+  <img src="site/logo-light.svg" width="176" height="50" alt="NEXORA PRO">
+  <a class="ask" data-wa href="https://wa.me/22277102077">واتساب</a>
 </header>
-
 <main id="main">
-<section class="in day" id="program">
-  <h2>يوم كامل في محلك</h2>
-  <p class="lead">من أول زبون إلى إغلاق الباب. الصور من البرنامج نفسه، والأسماء والأرقام فيها للمثال.</p>
-  <div class="row">
-    <div><h3>تبيع بضغطتين</h3><p>اختر الصنف أو امسح الباركود، ثم «إتمام البيع». الدفع نقداً أو بنكيلي أو مصرفي أو السداد أو غيرها، أو بالدين.</p></div>
-    <img src="site/sell.webp" loading="lazy" width="1080" height="702" alt="أصناف المحل، وأمام كل صنف سعره والكمية الباقية">
+<section class="in hero" id="download">
+  <div class="say">
+    <h1>آخر النهار <span>شوف كم ربحت</span></h1>
+    <p>البيع والديون والبضاعة، كلهم قدامك في برنامج واحد. ويشتغل بلا إنترنت.</p>
+    <div class="acts">
+      <a class="btn gold" id="get" href="https://raw.githubusercontent.com/sideleminecheikh3040-eng/nexora-videos/refs/heads/claude/project-thread-y5n61q/NEXORA-PRO-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 5.500 10.500 4.400V11.500H3ZM11.500 4.300 21 3V11.500H11.500ZM3 12.500H10.500V19.600L3 18.500ZM11.500 12.500H21V21L11.500 19.700Z"/></svg>تنزيل على Windows</a>
+      <a class="btn dark" id="get-phone" href="#phone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.500h2"/></svg>تنزيل على الهاتف</a>
+    </div>
+    <p class="free"><b><bdi data-days>14 يوماً</bdi> مجاناً،</b> بلا كود وبلا دفع.</p>
+    <button class="link" id="send" type="button">أرسل الرابط إلى كمبيوترك</button>
+    <p id="sent" role="status"></p>
   </div>
-  <div class="row">
-    <div><h3>الفاتورة باسم محلك</h3><p>تطبعها، أو ترسلها للزبون على واتساب. يظهر المبلغ بالأوقية الجديدة وتحته القديمة.</p></div>
-    <img src="site/invoice.webp" loading="lazy" width="1080" height="678" alt="فاتورة بيع فيها صنفان والمبلغ بالأوقية الجديدة والقديمة">
-  </div>
-  <div class="row">
-    <div><h3>الدين لا يضيع</h3><p>دفتر الديون يعرض من عليه دين وكم عليه ومن حان موعده، ورسالة التذكير جاهزة لترسلها على واتساب.</p></div>
-    <img src="site/debts.webp" loading="lazy" width="1080" height="390" alt="دفتر الديون: أمام كل زبون مبلغه وزر التذكير بواتساب">
-  </div>
-  <div class="row">
-    <div><h3>المخزون يُعدّ وحده</h3><p>كل بيع ينقص الكمية وكل شراء يزيدها. وينبهك البرنامج إلى ما قارب على النفاد، وإلى البضاعة الراكدة.</p></div>
-    <img src="site/stock.webp" loading="lazy" width="1080" height="489" alt="الكمية الباقية من كل صنف">
-  </div>
-  <div class="row">
-    <div><h3>ثم ربحك الصافي</h3><p>ربح ما بعته اليوم ناقصاً مصاريفك. وإن كنت تكتب في دفتر، تنقل مبيعات اليوم كلها مرة واحدة في الليل.</p></div>
-    <img src="site/profit.webp" loading="lazy" width="1080" height="260" alt="مصروفات اليوم والربح الصافي">
+  <div class="shop">
+    <svg class="awning" viewBox="0 0 1000 108" aria-hidden="true"><path fill="#0d8f96" d="M45.0 0H146.1L111.1 64A55.6 44 0 0 1 0.0 64ZM247.2 0H348.3L333.3 64A55.6 44 0 0 1 222.2 64ZM449.4 0H550.6L555.6 64A55.6 44 0 0 1 444.4 64ZM651.7 0H752.8L777.8 64A55.6 44 0 0 1 666.7 64ZM853.9 0H955.0L1000.0 64A55.6 44 0 0 1 888.9 64Z"/><path fill="#efb04a" d="M146.1 0H247.2L222.2 64A55.6 44 0 0 1 111.1 64ZM348.3 0H449.4L444.4 64A55.6 44 0 0 1 333.3 64ZM550.6 0H651.7L666.7 64A55.6 44 0 0 1 555.6 64ZM752.8 0H853.9L888.9 64A55.6 44 0 0 1 777.8 64Z"/></svg>
+    <picture><source media="(max-width:640px)" srcset="site/home-phone.webp" width="1080" height="615"><img class="screen" src="site/home.webp" width="1600" height="1000" fetchpriority="high" alt="الصفحة الأولى في البرنامج: مبيعات اليوم وربح الفواتير والمصاريف، وتحتها أزرار الأقسام"></picture>
+    <img class="hand" src="site/phone.webp" width="520" height="1068" alt="البرنامج نفسه على الهاتف">
   </div>
 </section>
 
-<section class="in day barber" id="barber">
-  <h2>وعندك محل حلاقة؟</h2>
-  <p class="lead">اختر نشاط الحلاقة في البداية، فتظهر لك أقسامه.</p>
-  <div class="row">
-    <div><h3>لكل حلاق حسابه</h3><p>كم رجلاً حلق، وكم نصيبه، وكم أخذ، وكم بقي له، لليوم والأسبوع والشهر. النصيب نصف الحلاقة، وتغيّره كما تتفقان، أو تجعله راتباً.</p><p>ومعه الدور والكراسي، وسعر عادي وسعر VIP، والمواعيد، والحلاقة المعتادة لكل زبون.</p></div>
-    <img src="site/barber.webp" loading="lazy" width="1017" height="648" alt="حساب حلاق: عدد من حلق لهم ومال الحلاقة ونصيبه وما أخذه وما بقي له">
-  </div>
-</section>
-
-<section class="more">
+<section class="cuts">
   <div class="in">
-    <h2>وما يحتاجه محلك بعد ذلك</h2>
-    <dl>
-      <div><dt>البضاعة</dt><dd>إدخال المنتجات من ملف Excel، وسعر الجملة، وملصقات الباركود، وتاريخ الصلاحية، والمقاسات والألوان.</dd></div>
-      <div><dt>الزبائن</dt><dd>البيع بالتقسيط، والحجز بالعربون، ومقاسات الخياطة، ومعرفة من يشتري منك أكثر.</dd></div>
-      <div><dt>الأمانات</dt><dd>من أخذ بضاعة من محلك ليبيعها في مكان آخر، تُسجَّل باسمه وتاريخها حتى يدفع ثمنها أو يردّها إلى المخزون.</dd></div>
-      <div><dt>المال</dt><dd>المصاريف، وديون الموردين، ومقارنة رصيد تطبيقات الدفع برصيدك، ونصيب كل شريك.</dd></div>
-      <div><dt>العاملون</dt><dd>كل عامل يدخل باسمه ورمزه، ولا يرى إلا ما تسمح به، وتعرف من ألغى فاتورة أو أعطى خصماً.</dd></div>
-    </dl>
+    <h2>اضغط وشوف</h2>
+    <div class="tiles">
+      <button type="button" aria-pressed="true" data-show="sell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12h11.2L21 7H6"/></svg>البيع</button>
+      <button type="button" aria-pressed="false" data-show="bill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v20l2.3-1.6L9.700 22l2.300-1.600L14.300 22l2.400-1.600L19 22V2l-2.300 1.600L14.300 2 12 3.600 9.700 2 7.300 3.600ZM9 9h6M9 13h6"/></svg>الفاتورة</button>
+      <button type="button" aria-pressed="false" data-show="debt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5ZM9 3v18M3 8h4M3 12h4M3 16h4M13 9h2M13 13h2"/></svg>الديون</button>
+      <button type="button" aria-pressed="false" data-show="stock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10"/></svg>البضاعة</button>
+      <button type="button" aria-pressed="false" data-show="gain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>الربح</button>
+      <button type="button" aria-pressed="false" data-show="barber"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 7.700 20 18M8.500 16.300 20 6"/></svg>الحلاقة</button>
+    </div>
+    <div class="view" aria-live="polite">
+      <figure id="show-sell"><figcaption>اختر الصنف واضغط «إتمام البيع»، والمخزون ينقص وحده.</figcaption><div><img src="site/sell.webp" loading="lazy" width="1080" height="702" alt="أصناف المحل، وأمام كل صنف سعره والكمية الباقية"></div></figure>
+      <figure id="show-bill" hidden><figcaption>باسم محلك، بالجديد والقديم، وترسلها في واتساب.</figcaption><div><img src="site/invoice.webp" loading="lazy" width="1080" height="678" alt="فاتورة بيع فيها صنفان والمبلغ بالأوقية الجديدة والقديمة"></div></figure>
+      <figure id="show-debt" hidden><figcaption>كل دين مكتوب باسم مولاه، وتذكيره بضغطة.</figcaption><div><img src="site/debts.webp" loading="lazy" width="1080" height="390" alt="دفتر الديون: أمام كل زبون مبلغه وزر التذكير بواتساب"></div></figure>
+      <figure id="show-stock" hidden><figcaption>شوف الباقي من كل صنف، واعرف اللي قريب يوفى.</figcaption><div><img src="site/stock.webp" loading="lazy" width="1080" height="489" alt="الكمية الباقية من كل صنف"></div></figure>
+      <figure id="show-gain" hidden><figcaption>المبيعات والمصاريف والربح، ملخص واحد كل ليلة.</figcaption><div><img src="site/night.webp" loading="lazy" width="1074" height="455" alt="ملخص نهاية اليوم: المبيعات والربح والمصروفات والديون"></div></figure>
+      <figure id="show-barber" hidden><figcaption>كل حلاق ونصيبه، ومعه الدور والمواعيد.</figcaption><div><img src="site/barber.webp" loading="lazy" width="1017" height="648" alt="حساب حلاق: عدد من حلق لهم ومال الحلاقة ونصيبه وما أخذه وما بقي له"></div></figure>
+    </div>
+    <p class="also"><b>وفيه ياسر غير هذا:</b> الأمانات، والتقسيط، والعربون، وسعر الجملة، والباركود، وحساب كل عامل، وبالعربية والفرنسية. <span>الصور من البرنامج، وأرقامها أمثلة.</span></p>
   </div>
 </section>
 
-<section class="price" id="price">
-  <div class="in">
-    <div class="pay">
-      <h2>السعر</h2>
-      <div class="plans" id="plans"><div class="plan"><p class="sum"><b>5,000</b> أوقية جديدة</p><p>50,000 أوقية قديمة</p><p class="term">مرة واحدة، مدى الحياة</p></div></div>
-      <p>لكمبيوتر واحد، وكل الأقسام مفتوحة. لا يوجد دفع داخل الموقع: تجرّب أولاً، ثم نتفق على واتساب.</p>
-    </div>
-    <ol class="stages">
-      <li><h3><bdi data-days>14 يوماً</bdi> مجاناً</h3><p>تستعمل البرنامج كاملاً في محلك، ببضاعتك وزبائنك، ودون أي كود.</p></li>
-      <li><h3>تنبيه قبل نهاية المدة</h3><p>يذكّرك البرنامج في الأيام الأخيرة وعند النهاية، ويعرض لك السعر وطريقة الاستمرار.</p></li>
-      <li><h3>تدفع ويصلك كود الاشتراك</h3><p>نرسله لك على واتساب، تكتبه في البرنامج فتُفعَّل الخدمة وتكمل من حيث توقفت. لا يضيع شيء مما كتبته.</p></li>
-    </ol>
-    <div class="ifnot">
-      <h3>وإذا لم تدفع؟</h3>
-      <div><h4>يتوقف</h4><p>تسجيل بيع أو شراء جديد، وتعديل البيانات.</p></div>
-      <div><h4>يبقى لك دائماً</h4><p>قراءة بياناتك كلها، وتصدير نسخة احتياطية منها.</p></div>
-    </div>
+<section class="in end">
+  <div class="price" id="price">
+    <h2>السعر</h2>
+    <div class="plans" id="plans"><div class="plan"><p class="sum"><b>5,000</b> أوقية جديدة</p><p>50,000 أوقية قديمة</p><p class="term">مرة واحدة، مدى الحياة</p></div></div>
+    <p>جرّبه <bdi data-days>14 يوماً</bdi> أولاً. زين لك؟ ادفع، ويصلك كود الاشتراك على واتساب. السعر لكمبيوتر واحد.</p>
+    <a class="btn dark" data-wa="السلام عليكم، أريد كود الاشتراك في NEXORA PRO" href="https://wa.me/22277102077">اطلب الكود</a>
   </div>
-</section>
-
-<section class="in get" id="download">
-  <div class="box">
-    <img src="site/icon.png" width="112" height="112" alt="">
-    <div>
-      <h2>نزّل NEXORA PRO</h2>
-      <p>للكمبيوتر: Windows 10 أو Windows 11 (نظام 64 بت)، ومساحة فارغة نحو 400 ميغابايت. حجم التحميل 69 ميغابايت.</p>
-    </div>
-    <div class="do">
-      <a class="btn gold" id="get" href="https://raw.githubusercontent.com/sideleminecheikh3040-eng/nexora-videos/refs/heads/claude/project-thread-y5n61q/NEXORA-PRO-Setup.exe">تنزيل على Windows</a>
-      <a class="btn line" id="get-phone" href="#phone">تنزيل على الهاتف</a>
-      <button class="btn plain" id="send" type="button">أرسل الصفحة إلى كمبيوترك</button>
-      <p id="sent" role="status"></p>
-    </div>
-  </div>
-
-  <h2 id="install">التثبيت في أربع خطوات</h2>
-  <p class="lead">الصور رسم للتوضيح، وقد تختلف الكلمات قليلاً حسب لغة جهازك.</p>
-  <ol class="steps">
-    <li><img src="site/step1.webp" loading="lazy" width="800" height="580" alt="ملف NEXORA-PRO-Setup.exe في مجلد التنزيلات"><h3>افتح الملف</h3><p>بعد التحميل تجده في «التنزيلات» باسم <bdi>NEXORA-PRO-Setup.exe</bdi>.</p></li>
-    <li><img src="site/step2.webp" loading="lazy" width="800" height="580" alt="نافذة Windows الزرقاء وفيها: مزيد من المعلومات"><h3>إن ظهرت نافذة زرقاء</h3><p>Windows لا يعرف البرنامج بعد. تأكد أنك حمّلته من هذه الصفحة، ثم «مزيد من المعلومات» و«تشغيل على أي حال».</p></li>
-    <li><img src="site/step3.webp" loading="lazy" width="800" height="580" alt="نافذة التثبيت وفيها زر تنصيب"><h3>اضغط «تنصيب»</h3><p>انتظر حتى يكتمل، ثم «إنهاء».</p></li>
-    <li><img src="site/step4.webp" loading="lazy" width="800" height="580" alt="أيقونة NEXORA PRO على سطح المكتب"><h3>افتح البرنامج</h3><p>اكتب اسمك واسم محلك ورقم هاتفك، وابدأ. شغّل الإنترنت في هذه المرة الأولى.</p></li>
-  </ol>
-  <div class="hand" id="phone">
-    <div>
-      <h2>محلك على هاتفك</h2>
-      <p class="lead">ترى المبيعات والديون والمخزون وأنت بعيد عن المحل، وتبيع وتغيّر الأسعار بكلمة مرورك. لـ iPhone وAndroid، دون متجر ودون دفع إضافي. ويلزم أن يكون البرنامج على كمبيوتر المحل.</p>
-      <a class="btn gold" href="https://nexora-phone.nexorapro-mr.workers.dev/">ثبّت التطبيق على هاتفك</a>
-      <ol class="stages">
-        <li><h3>ثبّت التطبيق على هاتفك</h3><p>افتح هذه الصفحة من الهاتف واضغط الزر. على iPhone افتحها في Safari، ثم زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». وعلى Android اضغط «تثبيت». إن جئت من TikTok أو WhatsApp ولم تجد ذلك، فافتح الصفحة في Safari على iPhone أو Chrome على Android.</p></li>
-        <li><h3>شغّل الهاتف من الكمبيوتر</h3><p>في البرنامج على كمبيوتر المحل افتح «الهاتف»، ثم اضغط «تشغيل الهاتف»، فتظهر لك صورة. إن لم تجد «الهاتف»، فثبّت <a href="#download">آخر نسخة</a> فوق نسختك.</p></li>
-        <li><h3>امسح الصورة من التطبيق</h3><p>افتح NEXORA PRO على هاتفك، ووجّه كاميرته إلى الصورة. لا تعطها لأحد خارج المحل.</p></li>
-        <li><h3>ادخل كما تدخل في المحل</h3><p>برقم هاتفك وكلمة مرورك نفسها.</p></li>
-      </ol>
-      <p class="closed"><b>إذا كان كمبيوتر المحل مغلقاً أو بلا إنترنت،</b> يعرض لك الهاتف آخر الأرقام ووقتها، ولا تستطيع أن تغيّر شيئاً حتى يُفتح.</p>
-    </div>
-    <img src="site/phone.webp" loading="lazy" width="520" height="1068" alt="صفحة البيع في البرنامج كما تظهر على الهاتف">
-  </div>
-</section>
-
-<section class="ask" id="questions">
-  <div class="in">
-    <h2>أسئلة التجار</h2>
-    <div class="qs">
-      <details open><summary>هل يحتاج إلى إنترنت؟</summary><p>البيع والمخزون والديون والتقارير تعمل دون إنترنت. تحتاجه للتحميل، ولأول تشغيل، ولإرسال رسائل واتساب، ولفتح المحل من هاتفك.</p></details>
-      <details><summary>أين تُحفظ بياناتي، وماذا يصلكم؟</summary><p>المبيعات والزبائن والديون تُحفظ على كمبيوترك وحده ولا تصلنا. يصلنا عند أول تشغيل ما نحتاجه لخدمتك فقط: اسمك واسم محلك ورقم هاتفك، واسم الكمبيوتر ورقمه، ويوم التثبيت.</p><p>وإن شغّلت الهاتف، تمر أرقام محلك إليه عبر الإنترنت مشفّرة، وتبقى نسخة مشفّرة من آخرها لتراها والكمبيوتر مغلق. لا يقرؤها إلا هاتفك وكمبيوترك، وتُحذف حين توقف الهاتف من البرنامج.</p></details>
-      <details><summary>وإذا تعطل الكمبيوتر؟</summary><p>يحفظ البرنامج نسخة احتياطية وحده على الجهاز نفسه. انقل آخرها إلى فلاشة من حين إلى آخر، فتستعيد بها محلك على جهاز آخر.</p></details>
-      <details><summary>هل يعمل على الهاتف؟</summary><p>نعم، يفتح هاتفك المحل الذي على الكمبيوتر، على iPhone وAndroid. لكنه لا يعمل وحده: يلزم أن يكون البرنامج على كمبيوتر المحل. <a href="#phone">طريقة ربط الهاتف</a></p></details>
-      <details><summary>لأي محل يصلح؟</summary><p>الملاحف والملابس، والعطور، والمواد الغذائية، والهواتف، والصيدليات، ومحلات الحلاقة وغيرها. تختار نشاطك في البداية فتظهر الأقسام المناسبة له.</p></details>
-      <details><summary>بأي لغة؟</summary><p>بالعربية والفرنسية، وتغيّر اللغة متى شئت.</p></details>
-    </div>
+  <div class="help">
+    <details id="install"><summary>كيف أثبّته على Windows؟</summary><ol>
+      <li>افتح <bdi>NEXORA-PRO-Setup.exe</bdi> من «التنزيلات».</li>
+      <li>إن ظهرت نافذة زرقاء، فلأن Windows لا يعرف البرنامج بعد. تأكد أنك نزّلته من هذه الصفحة، ثم «مزيد من المعلومات» و«تشغيل على أي حال».</li>
+      <li>اضغط «تنصيب» ثم «إنهاء».</li>
+      <li>افتح البرنامج والإنترنت شغّال أول مرة، واكتب اسمك واسم محلك ورقمك.</li></ol>
+      <p>يلزم Windows 10 أو 11 (نظام 64 بت). حجم الملف 69 ميغابايت.</p></details>
+    <details id="phone"><summary>كيف أثبّته على الهاتف؟</summary><ol>
+      <li>من هاتفك <a href="https://nexora-phone.nexorapro-mr.workers.dev/">افتح التطبيق</a>. على iPhone: في Safari، زر المشاركة ثم «إضافة إلى الشاشة الرئيسية». على Android: في Chrome، «تثبيت».</li>
+      <li>في كمبيوتر المحل افتح «الهاتف» ثم «تشغيل الهاتف»، فتظهر صورة.</li>
+      <li>افتح التطبيق على هاتفك وامسح الصورة، ثم ادخل برقمك وكلمة مرورك. لا تعطِ الصورة لأحد خارج المحل.</li></ol>
+      <p>يلزم أن يكون البرنامج على كمبيوتر المحل. وإذا كان مغلقاً، ترى في الهاتف آخر الأرقام فقط.</p></details>
+    <details><summary>وإن ما دفعت بعد التجربة؟</summary><p>ينبهك البرنامج قبل النهاية، ثم يتوقف تسجيل البيع والتعديل. وتبقى لك دائماً قراءة بياناتك وتصدير نسخة احتياطية منها. وإذا دفعت تكمل من حيث توقفت.</p></details>
+    <details><summary>أين بياناتي، وماذا يصلكم؟</summary><p>مبيعاتك وزبائنك وديونك على كمبيوترك، ولا تصلنا. يصلنا عند أول تشغيل: اسمك واسم محلك ورقم هاتفك، واسم الكمبيوتر ورقمه، ويوم التثبيت.</p><p>وإن شغّلت الهاتف، تمر أرقام محلك إليه عبر الإنترنت مشفّرة، وتبقى نسخة مشفّرة من آخرها حتى توقفه. لا يقرؤها إلا هاتفك وكمبيوترك.</p><p>ويحفظ البرنامج نسخة احتياطية على الجهاز نفسه، فانقلها إلى فلاشة من حين إلى آخر.</p></details>
   </div>
 </section>
 </main>
-
 <footer>
-  <div class="in">
-    <img src="site/logo-dark-background.svg" width="176" height="50" alt="NEXORA PRO" loading="lazy">
-    <p>للسؤال عن البرنامج أو طلب المساعدة في التثبيت:</p>
-    <a class="phone" data-wa href="https://wa.me/22277102077"><bdi dir="ltr" data-phone>+222 77 10 20 77</bdi></a>
-    <p>واتساب، موريتانيا</p>
-  </div>
+  <div class="in"><p>عندك سؤال؟ اكتب لنا</p><a data-wa href="https://wa.me/22277102077"><bdi dir="ltr" data-phone>+222 77 10 20 77</bdi></a></div>
 </footer>
 <script src="site/site.js"></script>
 </body>
